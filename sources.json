@@ -3749,6 +3749,12 @@
             }
         ]
     },
+	"rmv-mitbus": {
+  "name": "MIT.BUS Gießen",
+  "sources": [
+    "https://www.stadtwerke-giessen.de/fileadmin/user_upload/Bilder_und_PDF_s/Nahverkehr/Downloads/Liniennetzplan_und_Umgebungsplan/2026-12-13_MIT.BUS_Liniennetzplan_2027_A4.pdf"
+  ]
+}
     {
         "shortOperatorName": "rmv-vgf-tram",
         "contributors": [
